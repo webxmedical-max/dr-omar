@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Sitemap: https://dr-omar.webxmed.ma/sitemap.xml
